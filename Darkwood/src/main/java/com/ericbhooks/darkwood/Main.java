@@ -1,4 +1,4 @@
-package com.ericbhooks;
+package com.ericbhooks.darkwood;
 
 import com.googlecode.lanterna.TerminalSize;
 import com.googlecode.lanterna.TextColor;

@@ -46,6 +46,6 @@ public class Main {
 //            System.out.println(ioe.getMessage());
 //        }
 
-        GameTerminal gt = new GameTerminal();
+        GameTerminal gt = new GameTerminal("Darkwood - Realm of the Elves");
     }
 }

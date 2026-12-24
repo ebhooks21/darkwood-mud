@@ -18,7 +18,7 @@ public class SystemMessageManager {
     /**
      * Static method to output a system message.
      */
-    public static void outputSystemMessage(String msg) {
+    public static void outputSystemMessage(String msg, String title) {
        //Check to see if we are in the console or in a window
        if(System.console() != null) {
            //We are running in the console
@@ -27,14 +27,14 @@ public class SystemMessageManager {
 
        else {
            //We are running graphically
-           JOptionPane.showMessageDialog(null, msg, "Darkwood", JOptionPane.INFORMATION_MESSAGE);
+           JOptionPane.showMessageDialog(null, msg, title, JOptionPane.INFORMATION_MESSAGE);
        }
     }
 
     /**
      * Static method to output a system error.
      */
-    public static void outputSystemError(String msg) {
+    public static void outputSystemError(String msg, String title) {
         //Check to see if we are in the console or in a window
         if(System.console() != null) {
             //We are running in the console
@@ -43,7 +43,7 @@ public class SystemMessageManager {
 
         else {
             //We are running graphically
-            JOptionPane.showMessageDialog(null, msg, "Error", JOptionPane.ERROR_MESSAGE);
+            JOptionPane.showMessageDialog(null, msg, title + " - Error", JOptionPane.ERROR_MESSAGE);
         }
     }
 }

@@ -1,5 +1,6 @@
 package com.ericbhooks.darkwood.gameterminal;
 
+import com.ericbhooks.darkwood.systemmessage.SystemMessageManager;
 import com.googlecode.lanterna.terminal.DefaultTerminalFactory;
 import com.googlecode.lanterna.terminal.Terminal;
 
@@ -21,11 +22,13 @@ public class GameTerminal {
     public GameTerminal() {
         try {
             //Create a new terminal
-            term = new DefaultTerminalFactory().createTerminal();
+            term = new DefaultTerminalFactory().setTerminalEmulatorTitle("Darkwood").createTerminal();
+            SystemMessageManager.outputSystemMessage("Terminal Created Successfully.");
         }
 
         catch(IOException ioe) {
-
+            SystemMessageManager.outputSystemError("Unable to create Game Terminal.");
+            System.exit(-1);
         }
     }
 }

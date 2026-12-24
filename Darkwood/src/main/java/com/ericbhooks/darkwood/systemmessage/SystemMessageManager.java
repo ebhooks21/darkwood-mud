@@ -1,13 +1,12 @@
 package com.ericbhooks.darkwood.systemmessage;
 
+import javax.swing.*;
+
 /**
  * SystemMessagemanager.java
  * Author: Eric Hooks, 2026
  * Purpose: To display system messages agnostically.
  */
-
-import javax.swing.*;
-
 public class SystemMessageManager {
     /**
      * Main constructor for the SystemMessageManager class.
